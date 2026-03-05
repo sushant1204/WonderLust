@@ -1,0 +1,48 @@
+<% layout("./layouts/boilerplate") %>
+
+    <body>
+        <h1>All Listings</h1>
+        <!-- <form action="/listings/new" method="GET">
+        <button>Add New Listing</button>
+    </form> -->
+        <div class="row row-cols-lg-3 row-cols-md-2 row-cols-sm-1 g-4">
+            <% for(let listing of listings) { %>
+                <a href="/listings/<%=listing._id%>" class="link">
+                    <div class="col">
+                        <div class="card h-100 listing-card">
+                            <img src="<%= listing.image.url %>" class="card-img-top" alt="Listing-IMG">
+
+                            <div class="card-body index-card-body">
+                                <h5 class="card-title">
+                                    <%= listing.title %>
+                                </h5>
+                                <!-- <p class="card-text">
+                                    <%= listing.description %>
+                                </p> -->
+                            </div>
+                            <div class="show-info">
+                                
+                            </div>
+                            <ul class="list-group list-group-flush">
+                                <!-- <li class="list-group-item">
+                                    Location : <%= listing.location %>
+                                </li>
+                                <li class="list-group-item">
+                                    Country : <%= listing.country %>
+                                </li> -->
+                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                    <span>
+                                        Price : ₹ <%= listing.price.toLocaleString("en-IN") %> / night
+                                    </span>
+                                    <!-- <span class="star">⭐ <%= listing.stars %></span> -->
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </a>
+            <% } %>
+        </div>
+
+
+
+    </body>

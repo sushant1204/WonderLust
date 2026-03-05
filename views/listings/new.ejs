@@ -1,0 +1,65 @@
+<% layout("./layouts/boilerplate") %>
+
+    <body>
+        <form class="row g-3 needs-validation" action="/listings" method="POST" enctype="multipart/form-data">
+            <div class="col-md-12">
+                <label for="title" class="form-label">Title</label>
+                <input type="text" class="form-control" id="title" name="title" required>
+                <div class="valid-feedback">
+                    Looks good!
+                </div>
+            </div>
+            <div class="col-md-12">
+                <label for="description" class="form-label">Description</label>
+                <textarea class="form-control" id="description" rows="3" name="description" required></textarea>
+            </div>
+            <!-- <div class="col-12">
+                <label for="url" class="form-label">Image URL</label>
+                <input type="text" class="form-control" id="url" name="url" placeholder="Enter image URL here">
+            </div> -->
+            <div class="col-12">
+                <label for="image" class="form-label">Upload Image</label>
+                <input type="file" class="form-control" id="image" name="image" placeholder="Upload image">
+            </div>
+            <div class="col-12">
+                <label for="price" class="form-label">Price</label>
+                <input type="number" class="form-control" id="price" name="price" required>
+                <div class="invalid-feedback">
+                    Please choose a valid price.
+                </div>
+            </div>
+            <div class="col-12">
+                <label for="location" class="form-label">Location</label>
+                <input type="text" class="form-control" id="location" name="location" required>
+            </div>
+            <div class="col-md-12">
+                <label for="country" class="form-label">Country</label>
+                <input type="text" class="form-control" id="country" name="country" required>
+            </div>
+            <div class="col-12" style="margin-bottom: 1rem;">
+                <button type="submit" class="btn btn-primary">Add</button>
+            </div>
+        </form>
+    </body>
+
+    <!-- <body>
+        <h2>Create New Listing</h2>
+        <form action="/listings" method="POST">
+            <label for="title">Title :</label>
+            <input type="text" name="title" id="title">
+            <br><br>
+            <label for="description">Description :</label>
+            <textarea name="description" id="description" style="height:80px; width:200px;"></textarea>
+            <br><br>
+            <label for="price">Price :</label>
+            <input type="number" name="price" id="price">
+            <br><br>
+            <label for="location">Location :</label>
+            <input type="text" name="location" id="location">
+            <br><br>
+            <label for="country">Country : </label>
+            <input type="text" name="country" id="country">
+            <br><br>
+            <button>Submit</button>
+        </form>
+    </body> -->
